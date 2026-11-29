@@ -1,7 +1,7 @@
 {
   "name": "dev.vinyl.remoteosc",
-  "version": "1.2.19",
-  "displayName": "RemoteOSC Avatar Exporter",
+  "version": "1.2.20",
+  "displayName": "Vinyl's RemoteOSC Avatar Exporter",
   "description": "Export final avatar parameters and expression menus for RemoteOSC at build time.",
   "unity": "2022.3",
   "author": { "name": "Vinyl", "url": "https://www.vinyl.dev" },
